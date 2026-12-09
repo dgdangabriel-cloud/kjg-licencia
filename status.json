@@ -1,5 +1,6 @@
 {
   "allow": true,
   "msg": "",
-  "until": ""
+  "until": "",
+  "minVersion": "0"
 }
