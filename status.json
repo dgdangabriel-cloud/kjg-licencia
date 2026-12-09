@@ -1,5 +1,5 @@
 {
-  "allow": false,
-  "msg": "Test blokovania – čoskoro odblokujem.",
+  "allow": true,
+  "msg": "",
   "until": ""
 }
