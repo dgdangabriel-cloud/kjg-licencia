@@ -1,6 +1,6 @@
 {
-  "allow": true,
-  "msg": "",
+  "allow": false,
+  "msg": "Toto je skúšobné zablokovanie programu (test diaľkového blokátora).",
   "until": "",
   "minVersion": "0"
 }
