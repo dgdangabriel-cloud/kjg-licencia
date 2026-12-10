@@ -1,6 +1,6 @@
 {
   "allow": false,
-  "msg": Licencia vypršala,
+  "msg": "Licencia vypršala",
   "until": "",
   "minVersion": "2.87"
 }
